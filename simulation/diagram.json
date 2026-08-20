@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "author": "Smart Parking System",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 0, "left": 0 },
+    { "type": "wokwi-hc-sr04", "id": "ultrasonic1", "top": -150, "left": 100 },
+    { "type": "wokwi-hc-sr04", "id": "ultrasonic2", "top": -150, "left": 250 },
+    { "type": "wokwi-hc-sr04", "id": "ultrasonic3", "top": -150, "left": 400 },
+    { "type": "wokwi-servo", "id": "servo1", "top": 150, "left": 100 },
+    { "type": "wokwi-lcd1602", "id": "lcd", "top": 150, "left": 300 }
+  ],
+  "connections": [
+    [ "uno:0", "ultrasonic1:TRIG", "green", [ "v0" ] ],
+    [ "uno:1", "ultrasonic1:ECHO", "green", [ "v0" ] ],
+    [ "uno:A4", "lcd:SDA", "blue", [ "v0" ] ],
+    [ "uno:A5", "lcd:SCL", "blue", [ "v0" ] ]
+  ]
+}
